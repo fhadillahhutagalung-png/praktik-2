@@ -5,8 +5,8 @@ import "./App.css";
 
 function App() {
   const student = {
-    name: "Riyan Wardhana",
-    nim: "4233550008",
+    name: "Fhadillah Br Hutagalung",
+    nim: "4231250004",
     prodi: "Ilmu Komputer",
   };
 
